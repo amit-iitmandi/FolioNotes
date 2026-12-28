@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stacked note card shadow -->
+    <path
+        android:fillColor="#DDE8E3"
+        android:pathData="M34,30 L72,30 C76.4,30 80,33.6 80,38 L80,76 C80,80.4 76.4,84 72,84 L38,84 C33.6,84 30,80.4 30,76 L30,38 C30,33.6 33.6,30 34,30 Z" />
+    <!-- Main warm ivory sheet -->
+    <path
+        android:fillColor="#FCFBF7"
+        android:pathData="M32,26 L64,26 L76,38 L76,74 C76,77.3 73.3,80 70,80 L32,80 C28.7,80 26,77.3 26,74 L26,32 C26,28.7 28.7,26 32,26 Z" />
+    <!-- Folded corner -->
+    <path
+        android:fillColor="#B9D1C7"
+        android:pathData="M64,26 L64,34 C64,36.2 65.8,38 68,38 L76,38 Z" />
+    <!-- Note lines -->
+    <path
+        android:fillColor="#2D5B4E"
+        android:pathData="M36,44 h24 a2,2 0 0 1 0,4 h-24 a2,2 0 0 1 0,-4 z" />
+    <path
+        android:fillColor="#5B8275"
+        android:pathData="M36,54 h30 a1.8,1.8 0 0 1 0,3.6 h-30 a1.8,1.8 0 0 1 0,-3.6 z" />
+    <path
+        android:fillColor="#5B8275"
+        android:pathData="M36,63 h22 a1.8,1.8 0 0 1 0,3.6 h-22 a1.8,1.8 0 0 1 0,-3.6 z" />
+    <!-- Accent check dot -->
+    <path
+        android:fillColor="#E07A5F"
+        android:pathData="M66,64.8m-3.6,0a3.6,3.6 0 1,1 7.2,0a3.6,3.6 0 1,1 -7.2,0" />
+</vector>

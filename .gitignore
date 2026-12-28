@@ -1,0 +1,18 @@
+# Local configuration & secrets
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Release signing keys - NEVER commit these!
+keystore.properties
+*.jks
+*.keystore
+*.aab
+*.apk

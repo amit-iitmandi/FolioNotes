@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Folio Notes</string>
+    <string name="reminder_channel_name">Note Reminders</string>
+    <string name="reminder_channel_desc">Notifications for scheduled note reminders</string>
+</resources>
